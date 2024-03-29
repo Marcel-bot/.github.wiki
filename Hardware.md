@@ -1,6 +1,4 @@
 # Hardware
-
-## Components
 |Component name|Number|
 |-|-|
 |Raspberry pi 5|1|
