@@ -1,0 +1,1 @@
+The model of the robot was created on Fusion 360 and 3d printed with sunlu Pla+. The design was designed to look friendly and be as cheap to produce as possible. We made the robot that size in order to be easy to transport and in order to be able to use cheaper motors. The robot was designed to use readily available parts.
