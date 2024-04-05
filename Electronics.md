@@ -22,10 +22,10 @@
 For this project, we used an 8GB Raspberry PI 5 for the processing of the robot
 
 # M.A.R.C.E.L Camera Module
-The M.A.R.C.E.L Camera Module is a DIY 3D camera and microphone array, repurposed from an old Xbox 360 Kinect. To ensure compatibility, we disassembled the Kinect, removing the base and motors, and resized the frame to fit a custom, more compact enclosure. We also made a custom adapter board to make it compatible with the Raspberry PI. This camera module serves multiple functions, including 3D scanning, depth detection, motion tracking, and audio input.
+The M.A.R.C.E.L Camera Module is a DIY 3D camera and microphone array, repurposed from an old Xbox 360 Kinect. To ensure compatibility, we disassembled the Kinect, removing the base and motors, and resized the frame to fit a custom, more compact enclosure. We also made a custom adapter board to make it compatible with the Raspberry PI. This camera module serves multiple functions, including 3D scanning, depth detection, motion tracking, and audio input. We chose this module because it is the cheapest way to add a 3d depth camera to the robot.
 
 # MG996R and SG90 Motors
-The MG996R Motors are used in the arms and neck. These motors are powerful, cheap and small and the perfect choice for our robot. Each arm has 4 MG996R motors and 2 SG90 motors for the grippers, giving the arms 5 Dof(degrees of freedom). The other 2 motors are located in the robot's neck, making the robot head have 2 DoF.
+The MG996R Motors are used in the arms and neck. These motors are powerful, cheap and small and the perfect choice for our robot. Each arm has 4 MG996R motors and 2 SG90 motors for the grippers, giving the arms 5 Dof(degrees of freedom). The other 2 motors are located in the robot's neck, making the robot head have 2 DoF. We chose these motors because they are easy to find, strong, cheap and light.
 
 # NEMA23 Motors and TB6600 Drivers
 The 2 NEMA23 Motors are located in the base of the robot and provide the movement of the robot. The motors are driven by the TB6600 drivers.
