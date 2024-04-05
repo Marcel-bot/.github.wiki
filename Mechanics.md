@@ -14,4 +14,4 @@ The torso of the robot contains the M.A.R.C.E.L Camera Module, A speaker and the
 Each arm has 5 DoF, each arm containing 6 servos.
 
 # Base
-The base is imi bag pula
+The base is the "Leg" of the robot. In the base are located 2 nema 23 motors that provide movement. The base has 2 actuated scooter wheels and 2 pivoting wheels, making the movement like a roomba.
