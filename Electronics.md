@@ -31,7 +31,11 @@ The MG996R Motors are used in the arms and neck. These motors are powerful, chea
 The 2 NEMA23 Motors are located in the base of the robot and provide the movement of the robot. The motors are driven by the TB6600 drivers.
 
 # Visaton K 50 WP Speaker
-The Speaker provides the voice and audio output of the robot.
+The Speaker provides the voice and audio output of the robot. We chose them for the clear audio quality and their use in other products for voice reproduction.
 
 # ESP 32
+We used ESP32 microcontrollers for the communication between the Raspberry Pi and the other Arduino development boards due to their high processing power compared to their arduino counterparts. Also this processing power is used to drive the two eye displays.
+
+# Arduino Nano
+The arduino Nano is used for controlling the arms, neck, base and ultrasonic sensors due to their ease of use, 5v output and cheap price. Another factor is their small footprint, taking up very little space compared to an arduino UNO.
 
