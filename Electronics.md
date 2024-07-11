@@ -3,39 +3,41 @@
 |-|-|
 |Raspberry PI 5|1|
 |ESP 32|3|
-|Arduino Nano|5?|
+|Arduino Nano|4|
+|Esp32 CAM|1|
 |GC9A01 Display|2|
-|SSD1306 Display|1|
-|M.A.R.C.E.L Camera Module|1|
 |Visaton K 50 WP|1|
 |MG996R Motor|10|
-|SG90 Motor|4|
+|MG90S Motor|4|
 |NEMA23 Motor|2|
 |TB6600 Driver|2|
-|EC11 ENCODER|1|
-|Buttons|4|
-|MPU6050|1|
 |HC-SR04|6|
-|24v Battery|?|
+|24v Battery|1(în viitor)|
+|Modul Voltmetru|1|
 
-# Raspberry PI 5
-For this project, we used an 8GB Raspberry PI 5 for the processing of the robot
+# Raspberry Pi:
+Am optat pentru utilizarea unui Raspberry Pi pentru procesarea datelor datorită ușurinței de utilizare și capacității de a satisface cerințele noastre de calcul. Platforma oferă flexibilitate și accesibilitate, fiind ideală pentru conectarea robotului la un server, unde va fi procesat modelul de inteligență artificială.
+# ESP32:
+Folosim ESP32 pentru operațiuni care necesită un procesor mai performant și mai mult RAM decât ne poate oferi un Arduino Nano, cum ar fi comunicarea între Arduino Nano-uri și Raspberry Pi sau controlul ochilor robotului. 
+# Arduino Nano:
+Am ales Arduino Nano pentru controlul circuitelor interioare ale robotului, cum ar fi controlul mâinilor, gâtului și mișcarea bazei. Aceste plăci compacte sunt ușor de găsit, simplu de utilizat și eficiente din punct de vedere al consumului de curent, ceea ce este esențial pentru funcționarea pe baterii a robotului nostru.
 
-# M.A.R.C.E.L Camera Module
-The M.A.R.C.E.L Camera Module is a DIY 3D camera and microphone array, repurposed from an old Xbox 360 Kinect. To ensure compatibility, we disassembled the Kinect, removing the base and motors, and resized the frame to fit a custom, more compact enclosure. We also made a custom adapter board to make it compatible with the Raspberry PI. This camera module serves multiple functions, including 3D scanning, depth detection, motion tracking, and audio input. We chose this module because it is the cheapest way to add a 3d depth camera to the robot.
+# Alimentare
+## Sursă de Alimentare:
+Pentru testare și aplicații care nu necesită mișcare, am inclus o sursă de alimentare de 24V și 10A pentru a asigura energie robotului nostru.
 
-# MG996R and SG90 Motors
-The MG996R Motors are used in the arms and neck. These motors are powerful, cheap and small and the perfect choice for our robot. Each arm has 4 MG996R motors and 2 SG90 motors for the grippers, giving the arms 5 Dof(degrees of freedom). The other 2 motors are located in the robot's neck, making the robot head have 2 DoF. We chose these motors because they are easy to find, strong, cheap and light.
+## Acumulatori:
+Folosim acumulatori formați din 35 de celule 18650. Acest acumulator va alimenta robotul la o tensiune de 24v. Nivelul bateriei este indicat de modulul de voltmetru de pe robot.
 
-# NEMA23 Motors and TB6600 Drivers
-The 2 NEMA23 Motors are located in the base of the robot and provide the movement of the robot. The motors are driven by the TB6600 drivers.
+# Motoare Nema23:
+Am ales două motoare Nema 23 pentru roțile robotului datorită cuplului mare pe care îl oferă și ușurinței de utilizare. Deși nu sunt ideale pentru aplicații pe baterii, am implementat funcții de economisire a curentului pentru a maximiza eficiența energetică.
+Servomotoare MG966:
+Aceste servomotoare sunt utilizate pentru gâtul și mâinile robotului datorită cuplului mare și a unghiului precis pe care îl oferă. Sunt esențiale pentru controlul fiecărei articulații și oferă o performanță excelentă raportată la preț.
+# Servomotoare MG90:
+Aceste servomotoare compacte sunt folosite pentru palma și încheietura palmei robotului, datorită dimensiunilor lor reduse și prețului accesibil.
+# Ecrane pentru Ochi:
+Folosim aceste ecrane pentru a da viață robotului nostru, permițându-i să exprime emoții și intenții. Sunt ușor de controlat și contribuie semnificativ la personalitatea și expresivitatea sa.
+# Senzori de Distanță Ultrasonici:
+Acești senzori sunt esențiali pentru prevenirea coliziunilor cu obiecte din jur și asigurarea unei mișcări sigure și eficiente a robotului.
 
-# Visaton K 50 WP Speaker
-The Speaker provides the voice and audio output of the robot. We chose them for the clear audio quality and their use in other products for voice reproduction.
-
-# ESP 32
-We used ESP32 microcontrollers for the communication between the Raspberry Pi and the other Arduino development boards due to their high processing power compared to their arduino counterparts. Also this processing power is used to drive the two eye displays.
-
-# Arduino Nano
-The arduino Nano is used for controlling the arms, neck, base and ultrasonic sensors due to their ease of use, 5v output and cheap price. Another factor is their small footprint, taking up very little space compared to an arduino UNO.
 
